@@ -889,6 +889,150 @@
       .promo-video-badge{align-self:flex-start}
     }
 
+
+    /* ===== Meeting-day important information ===== */
+    .day-info{
+      position:relative;
+      padding:30px 0 38px;
+      background:
+        radial-gradient(circle at 8% 12%,rgba(18,159,170,.10),transparent 30%),
+        radial-gradient(circle at 92% 18%,rgba(20,87,161,.10),transparent 32%),
+        linear-gradient(180deg,#f8fcff,#eef7fb);
+      border-bottom:1px solid #d7e6ef;
+    }
+    .day-info-head{
+      display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:20px
+    }
+    .day-info-eyebrow{
+      display:inline-flex;align-items:center;gap:7px;padding:6px 11px;margin-bottom:8px;
+      border-radius:999px;background:#b42318;color:#fff;font-size:.79rem;font-weight:900;letter-spacing:.04em
+    }
+    .day-info h2{margin:0 0 7px;color:var(--navy);font-size:clamp(1.65rem,3vw,2.35rem)}
+    .day-info-head p{margin:0;color:var(--muted);line-height:1.7;max-width:760px}
+    .day-info-date{
+      flex:0 0 auto;padding:9px 13px;border-radius:999px;background:#fff;border:1px solid #cfe0ec;
+      color:#145b89;font-size:.87rem;font-weight:900;white-space:nowrap;box-shadow:0 6px 18px rgba(23,74,120,.07)
+    }
+    .day-info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .day-info-card{
+      background:#fff;border:1px solid #d8e6ef;border-radius:22px;overflow:hidden;
+      box-shadow:0 10px 28px rgba(10,54,92,.09)
+    }
+    .day-info-card.priority{
+      grid-column:1 / -1;background:linear-gradient(135deg,#fff8e8,#fff1cf);border-color:#efcf83
+    }
+    .day-info-card-body{padding:20px}
+    .day-info-card h3{margin:0 0 8px;color:var(--navy);font-size:1.18rem;line-height:1.4}
+    .day-info-card.priority h3{color:#7b4100}
+    .day-info-card p{margin:0;color:var(--muted);line-height:1.65;font-size:.94rem}
+    .day-info-meta{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+    .day-info-meta span{
+      display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border-radius:999px;
+      background:#eef7ff;border:1px solid #d3e7f6;color:#195b86;font-size:.82rem;font-weight:800
+    }
+    .day-info-card.priority .day-info-meta span{background:#fffaf0;border-color:#efd79f;color:#7a520d}
+    .day-info-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+    .day-info-btn{
+      display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border-radius:999px;
+      background:linear-gradient(135deg,#0b5eaa,#1177bd);color:#fff;font-weight:900;font-size:.88rem;
+      box-shadow:0 7px 16px rgba(13,90,170,.18)
+    }
+    .day-info-card.priority .day-info-btn{
+      background:linear-gradient(135deg,#c96a12,#a84c00);box-shadow:0 7px 16px rgba(168,76,0,.18)
+    }
+    .day-info-media{padding:0 14px 14px;margin:0}
+    .day-info-media a{display:block}
+    .day-info-media img{
+      display:block;width:100%;height:auto;border-radius:14px;border:1px solid #dbe7ee;background:#f5f8fa
+    }
+    .day-info-media figcaption{margin-top:8px;color:#66788a;font-size:.82rem;line-height:1.5}
+    .day-info-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:13px}
+    .day-info-gallery.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .day-info-gallery a{display:block}
+    .day-info-gallery img{
+      display:block;width:100%;height:150px;object-fit:cover;border-radius:12px;
+      border:1px solid #dbe7ee;background:#f5f8fa
+    }
+    .day-info-alert{
+      margin-top:12px;padding:10px 12px;border-radius:12px;background:#fff6da;
+      border:1px solid #efd88c;color:#735510;font-size:.88rem;line-height:1.55
+    }
+    @media(max-width:880px){
+      .day-info-head{flex-direction:column}
+      .day-info-grid{grid-template-columns:1fr}
+      .day-info-card.priority{grid-column:auto}
+      .day-info-date{white-space:normal}
+    }
+    @media(max-width:620px){
+      .day-info-gallery,.day-info-gallery.two{grid-template-columns:1fr}
+      .day-info-gallery img{height:auto}
+      .day-info-actions{flex-direction:column}
+      .day-info-btn{width:100%}
+    }
+
+
+    .drive-gate-alert{
+      margin:0 0 20px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      padding:18px 20px;
+      border-radius:20px;
+      background:linear-gradient(135deg,#fff1f0,#ffe3df);
+      border:2px solid #e45a4f;
+      box-shadow:0 10px 26px rgba(180,45,35,.12);
+    }
+    .drive-gate-alert-copy{
+      display:flex;
+      align-items:flex-start;
+      gap:14px;
+      min-width:0;
+    }
+    .drive-gate-alert-icon{
+      flex:0 0 48px;
+      width:48px;height:48px;
+      display:grid;place-items:center;
+      border-radius:15px;
+      background:#b42318;
+      color:#fff;
+      font-size:1.45rem;
+      box-shadow:0 6px 14px rgba(180,35,24,.22);
+    }
+    .drive-gate-alert h3{
+      margin:0 0 5px;
+      color:#8f1d16;
+      font-size:1.18rem;
+      font-weight:950;
+    }
+    .drive-gate-alert p{
+      margin:0;
+      color:#6f2b26;
+      line-height:1.65;
+      font-size:.96rem;
+    }
+    .drive-gate-alert strong{color:#8f1d16}
+    .drive-gate-btn{
+      flex:0 0 auto;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      padding:12px 18px;
+      border-radius:999px;
+      background:#b42318;
+      color:#fff;
+      font-weight:950;
+      white-space:nowrap;
+      box-shadow:0 8px 18px rgba(180,35,24,.22);
+      transition:.2s;
+    }
+    .drive-gate-btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(180,35,24,.28)}
+    @media(max-width:760px){
+      .drive-gate-alert{flex-direction:column;align-items:stretch}
+      .drive-gate-btn{width:100%}
+      .drive-gate-alert-icon{flex-basis:44px;width:44px;height:44px}
+    }
+
 </style>
 
   <!-- ===== NCFD2026 SEO ===== -->
@@ -939,78 +1083,109 @@
   <nav class="nav">
     <div class="container nav-inner">
       <div class="brand"><strong>2026 全國計算流體力學會議</strong><span>National Computational Fluid Dynamics Conference</span></div>
-      <div class="menu"><a href="#about">會議資訊</a><a href="#invitation-video">邀請影片</a><a href="#topics">徵稿主題</a><a href="#resources">投稿資源</a><a href="submission/auth.html">投稿專區</a><a href="registration/index.html">會議註冊</a><a href="#schedule">重要時程</a><a href="#agenda">議程</a><a href="#committee">會議組織</a><a href="#venue">會場與旅遊</a><a href="#lodging">住宿建議</a><a href="#organizers">主辦／協辦單位</a><a href="#sponsors">贊助廠商</a></div>
+      <div class="menu"><a href="#day-info">當日資訊</a><a href="#about">會議資訊</a><a href="#invitation-video">邀請影片</a><a href="#topics">徵稿主題</a><a href="#resources">投稿資源</a><a href="submission/auth.html">投稿專區</a><a href="registration/index.html">會議註冊</a><a href="#schedule">重要時程</a><a href="#agenda">議程</a><a href="#committee">會議組織</a><a href="#venue">會場與旅遊</a><a href="#lodging">住宿建議</a><a href="#organizers">主辦／協辦單位</a><a href="#sponsors">贊助廠商</a></div>
     </div>
   </nav>
 
-  <aside class="dining-alert" aria-label="餐飲需求調查提醒">
-    <div class="dining-alert-inner">
-      <div class="dining-alert-copy">
-        <div class="dining-alert-icon" aria-hidden="true">🍽️</div>
+  <section id="day-info" class="day-info">
+    <div class="container">
+      <div class="day-info-head">
         <div>
-          <div class="dining-alert-title">
-            <span class="dining-alert-tag">重要提醒</span>
-            餐飲需求調查｜敬請儘速填寫
-          </div>
-          <p>
-            為精準掌握會議用餐人數、提升餐飲品質並避免食材浪費，
-            敬請預計參與 NCFD2026 的與會者儘速登記用餐需求與人數，謝謝您的配合。
-          </p>
+          <div class="day-info-eyebrow">會議即將開始・重要資訊</div>
+          <h2>會議當日交通、停車與晚宴資訊</h2>
+          <p>請與會者於出發前確認接駁車、行政大樓停車位置，以及 12/12 水族實驗中心參訪入口與停車資訊。自駕前往者請務必先導航至「國立海洋生物博物館公務門」，再依現場工作人員引導前往行政大樓及停車區域。</p>
         </div>
+        <div class="day-info-date">📅 2026/12/11（五）– 12/12（六）</div>
       </div>
-      <a class="dining-alert-btn"
-         href="https://forms.gle/X37kVywmKhx9d3Fz6"
-         target="_blank"
-         rel="noopener">
-        📝 立即填寫用餐需求表單 ↗
-      </a>
-    </div>
-  </aside>
 
-  <aside class="activity-alert" aria-label="活動參與調查提醒">
-    <div class="activity-alert-inner">
-      <div>
-        <div class="activity-alert-copy">
-          <div class="activity-alert-icon" aria-hidden="true">📋</div>
+
+      <div class="drive-gate-alert" role="alert" aria-label="自駕與會者公務門導航提醒">
+        <div class="drive-gate-alert-copy">
+          <div class="drive-gate-alert-icon" aria-hidden="true">🚘</div>
           <div>
-            <div class="activity-alert-title">
-              <span class="activity-alert-tag">活動調查</span>
-              休閒活動參與意願｜敬請填寫
-            </div>
+            <h3>自駕與會者請特別注意｜請導航至「國立海洋生物博物館公務門」</h3>
             <p>
-              為便於安排活動內容與掌握實際參與人數，敬請預計參加者填寫活動調查表。
-              本活動預定於 <strong>2026/12/12（六）10:00–12:00</strong> 舉行，
-              歡迎有興趣的與會者先行登記。
+              <strong>請勿直接導航至一般遊客入口或一般觀光客付費停車場。</strong>
+              開車前往會場者，請先導航至「國立海洋生物博物館公務門」，再依現場指示前往行政大樓及指定停車區域。
             </p>
-            <div class="activity-alert-meta">
-              <span>📅 2026/12/12（六）</span>
-              <span>⏰ 10:00–12:00</span>
-              <span>📍 海生館園區體驗活動</span>
-            </div>
-            <div class="activity-alert-actions">
-              <a class="activity-alert-btn"
-                 href="https://forms.gle/1CZ9mHcBjk4rMhhAA"
-                 target="_blank"
-                 rel="noopener">
-                📝 立即填寫活動調查表單 ↗
-              </a>
-              <span class="activity-alert-note">內容包含水族實驗中心、珊瑚農場、仙后水母觀察區與珊瑚水桌等介紹。</span>
-            </div>
           </div>
         </div>
+        <a class="drive-gate-btn" href="https://maps.app.goo.gl/RDVt5nv5DRVdWPj16" target="_blank" rel="noopener noreferrer">
+          📍 開啟公務門 Google Maps ↗
+        </a>
       </div>
-      <figure class="activity-alert-figure">
-        <img src="assets/img/activity_aquarium_intro.jpg" alt="海生館活動介紹照片，包含水族實驗中心、珊瑚農場、仙后水母觀察區與珊瑚水桌。">
-        <figcaption>
-          活動介紹照片：國立海洋生物博物館水族實驗中心與相關展示內容，
-          可作為 12/12 活動時段之參考。
-        </figcaption>
-      </figure>
+
+      <div class="day-info-grid">
+        <article class="day-info-card priority">
+          <div class="day-info-card-body">
+            <h3>🍽️ 晚宴地點｜12/11（五）18:00–20:00</h3>
+            <p>晚宴地點與完整地址請直接開啟主辦單位提供的 Google Maps。建議與會者於晚宴前先確認導航與交通時間。</p>
+            <div class="day-info-meta">
+              <span>日期：12/11（五）</span>
+              <span>時間：18:00–20:00</span>
+            </div>
+            <div class="day-info-actions">
+              <a class="day-info-btn" href="https://maps.app.goo.gl/gFJMET8mTXyqC1Vm7" target="_blank" rel="noopener noreferrer">📍 開啟晚宴餐廳 Google Maps ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="day-info-card">
+          <div class="day-info-card-body">
+            <h3>🚌 會議接駁車資訊</h3>
+            <p>請依下方接駁車資訊圖確認班次與搭乘安排。建議先將圖片存至手機或點擊放大查看，方便當日查閱。</p>
+          </div>
+          <figure class="day-info-media">
+            <a href="assets/info/shuttle_bus.jpg" target="_blank" rel="noopener">
+              <img src="assets/info/shuttle_bus.jpg" alt="NCFD2026 接駁車資訊">
+            </a>
+            <figcaption>點擊圖片可放大查看接駁車完整資訊。</figcaption>
+          </figure>
+        </article>
+
+        <article class="day-info-card">
+          <div class="day-info-card-body">
+            <h3>🚗 海生館行政大樓｜會議停車資訊</h3>
+            <p><strong>自駕請先導航至「國立海洋生物博物館公務門」</strong>，再依圖示與現場指示前往行政大樓停車場及周邊可停車區域；請勿停入一般遊客付費停車場。</p>
+            <div class="day-info-alert"><strong>自駕提醒：</strong>請先由公務門進入，再依現場標示與工作人員引導停放。</div>
+            <div class="day-info-actions">
+              <a class="day-info-btn" href="https://maps.app.goo.gl/RDVt5nv5DRVdWPj16" target="_blank" rel="noopener noreferrer">📍 導航至海生館公務門 ↗</a>
+            </div>
+            <div class="day-info-gallery">
+              <a href="assets/info/admin_parking_1.png" target="_blank" rel="noopener"><img src="assets/info/admin_parking_1.png" alt="行政大樓導航位置"></a>
+              <a href="assets/info/admin_parking_2.png" target="_blank" rel="noopener"><img src="assets/info/admin_parking_2.png" alt="行政大樓停車場位置"></a>
+              <a href="assets/info/admin_parking_3.png" target="_blank" rel="noopener"><img src="assets/info/admin_parking_3.png" alt="行政大樓周邊可停車處"></a>
+            </div>
+            <div class="day-info-actions">
+              <a class="day-info-btn" href="assets/docs/admin_parking_info.pdf" target="_blank" rel="noopener">查看完整停車說明 PDF ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="day-info-card">
+          <div class="day-info-card-body">
+            <h3>🐠 12/12 休閒活動｜水族實驗中心入口與停車</h3>
+            <p>水族實驗中心距行政中心約 750 公尺，步行約 10 分鐘、開車約 2 分鐘。請由資料標示的公務門入口前往；現場設有小客車與巴士停車格。</p>
+            <div class="day-info-meta">
+              <span>📍 水族實驗中心</span>
+              <span>🚶 約 10 分鐘</span>
+              <span>🚗 約 2 分鐘</span>
+            </div>
+            <div class="day-info-gallery two">
+              <a href="assets/info/aquarium_visit_1.png" target="_blank" rel="noopener"><img src="assets/info/aquarium_visit_1.png" alt="水族實驗中心參訪入口位置"></a>
+              <a href="assets/info/aquarium_visit_2.png" target="_blank" rel="noopener"><img src="assets/info/aquarium_visit_2.png" alt="水族實驗中心停車資訊"></a>
+            </div>
+            <div class="day-info-alert"><strong>停車：</strong>依圖示使用小客車／巴士停車格；其他不影響動線的空地請依現場指示停放。</div>
+            <div class="day-info-actions">
+              <a class="day-info-btn" href="assets/docs/aquarium_visit_parking_info.pdf" target="_blank" rel="noopener">查看完整參訪與停車 PDF ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
     </div>
-  </aside>
+  </section>
 
-
-  <header class="hero">
+<header class="hero">
     <div class="container hero-inner">
       <div>
         <div class="badge">📣 1st Call for Papers</div>
@@ -1020,6 +1195,7 @@
         <div class="chips">
           <div class="chip">📅 2026/12/11（五）– 2026/12/12（六）</div>
           <a class="chip venue-chip" href="https://maps.app.goo.gl/kEts1wYAwioLVkqC7" target="_blank" rel="noopener" title="開啟 Google Maps">📍 國立海洋生物博物館行政大樓國際會議廳 ↗</a>
+          <a class="chip venue-chip" href="https://maps.app.goo.gl/RDVt5nv5DRVdWPj16" target="_blank" rel="noopener" title="自駕請由公務門進入">🚘 自駕導航：國立海洋生物博物館公務門 ↗</a>
           <a class="chip kenting-chip" href="https://www.ktnp.gov.tw/" target="_blank" rel="noopener" title="前往墾丁國家公園網站">🌊 墾丁周邊・學術 × 休閒 ↗</a>
         </div>
 
@@ -1028,9 +1204,10 @@
           <div>
             <strong>會場進入與停車提醒</strong>
             <p>
-              請由<strong>海生館行政中心門口</strong>進入會場；
+              <strong>自駕前往者請導航至「國立海洋生物博物館公務門」</strong>，
+              再依現場指示前往行政大樓與指定停車區域；
               <strong>請勿將車輛停入海生館一般觀光客的收費停車場。</strong>
-              建議出發前點選上方會場按鈕確認 Google Maps 導航位置。
+              <a class="text-link" href="https://maps.app.goo.gl/RDVt5nv5DRVdWPj16" target="_blank" rel="noopener">開啟公務門 Google Maps ↗</a>
             </p>
           </div>
         </div>
@@ -1087,7 +1264,7 @@
 <div class="container">
     <div class="quick-grid">
       <div class="quick-card"><div class="icon">📅</div><h3>會議日期</h3><p>2026/12/11（五）– 2026/12/12（六）</p></div>
-      <div class="quick-card"><div class="icon">📍</div><h3>會議地點</h3><p><a class="text-link" href="https://maps.app.goo.gl/kEts1wYAwioLVkqC7" target="_blank" rel="noopener">國立海洋生物博物館行政大樓國際會議廳 ↗</a></p><div class="location-note">🚘 請由海生館行政中心門口進入；請勿停入一般觀光客收費停車場。</div></div>
+      <div class="quick-card"><div class="icon">📍</div><h3>會議地點</h3><p><a class="text-link" href="https://maps.app.goo.gl/kEts1wYAwioLVkqC7" target="_blank" rel="noopener">國立海洋生物博物館行政大樓國際會議廳 ↗</a></p><div class="location-note">🚘 <strong>自駕請導航至國立海洋生物博物館公務門</strong>；請勿停入一般觀光客收費停車場。<br><a class="text-link" href="https://maps.app.goo.gl/RDVt5nv5DRVdWPj16" target="_blank" rel="noopener">開啟公務門 Google Maps ↗</a></div></div>
       <a class="quick-card" href="registration/index.html"><div class="icon">🎫</div><h3>會議註冊</h3><p>與會註冊 / 繳費 / 付款證明</p></a>
       <div class="quick-card"><div class="icon">🤝</div><h3>主辦／協辦單位</h3><p>主辦：中華民國航空太空學會、國立成功大學航空太空工程學系<br>協辦：國立海洋生物博物館</p></div>
     </div>
@@ -1273,23 +1450,11 @@
               <tr><td class="agenda-time">15:30–16:00</td><td>茶敘（1）</td></tr>
               <tr><td class="agenda-time">16:00–16:30</td><td>業界論壇</td></tr>
               <tr><td class="agenda-time">16:30–17:30</td><td>自由研討時間</td></tr>
-              <tr><td class="agenda-time">18:00–20:00</td><td><strong>晚宴</strong>（餐廳位置與地址請見下方 Google Maps）</td></tr>
+              <tr><td class="agenda-time">18:00–20:00</td><td><strong>晚宴</strong>（地點與導航請見首頁「會議當日重要資訊」）</td></tr>
             </tbody>
           </table>
         </div>
 
-          <div class="banquet-card">
-            <div>
-              <h4>🍽️ 12/11 晚宴餐廳與地址</h4>
-              <p>晚宴餐廳位置與完整地址請以主辦單位提供的 Google Maps 地點資訊為準；點擊右側按鈕即可開啟導航與查看門牌。</p>
-            </div>
-            <a class="banquet-map-btn"
-               href="https://maps.app.goo.gl/gFJMET8mTXyqC1Vm7"
-               target="_blank"
-               rel="noopener noreferrer">
-              📍 開啟晚宴餐廳 Google Maps ↗
-            </a>
-          </div>
 
         <div class="agenda-day">
           <h3 class="agenda-day-title">2026/12/12（六）</h3>
